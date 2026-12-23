@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Wajid Hussain 👋
 
-<!--
-**wajiddev1/wajiddev1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Full Stack MERN Developer
 
-Here are some ideas to get you started:
+I'm on a journey to become a professional Full Stack Developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently learning and building my skills in modern web development through structured learning, practical coding, and real-world projects.
+
+### 🚀 Currently Learning
+
+- HTML5 & CSS3
+- JavaScript (ES6+)
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Git & GitHub
+
+### 🎯 My Goals
+
+- Build strong programming fundamentals.
+- Develop real-world web applications.
+- Master the MERN Stack.
+- Write clean, maintainable code.
+- Build a professional developer portfolio.
+
+### 🛠️ Upcoming Projects
+
+- JavaScript Practice Projects
+- React Applications
+- REST APIs
+- Full Stack MERN Applications
+
+### 📫 Connect With Me
+
+- GitHub: [@wajiddev1](https://github.com/wajiddev1)
+
+---
+
+*Learning, building, and improving every day.*
